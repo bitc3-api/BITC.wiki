@@ -1,7 +1,7 @@
 #BITC Trading API简介  
 
-BITC为用户提供一套简单而又强大的开发工具，目的在于帮助用户快速高效地将BITC相关功能融合到自身应用中。本文档的作用在于帮助用户快速了解和上手BITC提供的api。 
-
+### _[中文](https://github.com/bitc3-api/BITC/wiki)_    
+### _[英文](https://github.com/bitc3-api/BITC-en/wiki)_
 
 ### HTTP API简介
 * [API调用描述（**必读**）](API调用描述（必读）)<br>
