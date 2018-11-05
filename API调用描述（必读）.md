@@ -10,7 +10,7 @@
 
 6.访问API需携带公共的请求需携带公共的请求参数。详情请查阅公共参数API和对应的API。  
   
-7.获取token需登录[Bitc3](https://www.bitc3.com/)并通过“我的-安全设置-获取token”获取access_token（标记API调用者的登录信息）  
+7.获取token需登录[Bitc3](https://www.bitc3.com/)并通过个人中心获取access_token（标记API调用者的登录信息）  
 
 
 _注意_：access_token等同于您的登录信息，为了您的用户信息以及资产安全，请保护好access_token。access_token失效后需重新获取验证您的登录信息.  
