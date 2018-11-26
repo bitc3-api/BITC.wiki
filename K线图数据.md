@@ -34,7 +34,7 @@
 
 ```
 # 请求
-POST https://www.bitc3.com/api/w/markets/kLine
+POST https://api.bitc3.com/api/w/markets/kLine
 Header   version：01
 Body  symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400
 # 响应
