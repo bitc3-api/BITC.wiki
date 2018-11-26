@@ -15,7 +15,14 @@
   |from	|10位时间戳|必输|开始时间|  
   |to	|10位时间戳|必输|结束时间|  
 
-5. 返回值描述：
+5. 请求示例：
+````
+# 请求
+POST https://api.bitc3.com/api/w/markets/kLine
+Header   version：01
+Body  symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400
+````
+6. 返回值描述：
 
   | 名字| 类型| 描述|
   | :--- | :--- | :--- |
@@ -30,13 +37,8 @@
   |v|数组|成交量|
   |nextTime|字符串|下一个K线柱的时间 如果在请求期间无数据 状态码为 no_data|  
 
-6. 示例：
-
-```
-# 请求
-POST https://api.bitc3.com/api/w/markets/kLine
-Header   version：01
-Body  symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400
+7. 响应示例：
+````
 # 响应
 {
   "s":"ok",
@@ -49,4 +51,4 @@ Body  symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400
   "v":[158.6020000000,181.6840000000],
   "nextTime":null
 }
-```
+````
