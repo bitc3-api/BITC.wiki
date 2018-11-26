@@ -3,7 +3,7 @@
 ### _[中文](https://github.com/bitc3-api/BITC/wiki)_    
 ### _[英文](https://github.com/bitc3-api/BITC-en/wiki)_
 
-### HTTP API简介
+### API简介
 * [API调用描述（**必读**）](API调用描述（必读）)<br>
 * [通用说明](通用说明)<br>
 * [代码错误说明](提示码说明)<br>
