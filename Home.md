@@ -13,7 +13,7 @@ BITC为用户提供一套简单而又强大的开发工具，目的在于帮助�
   | :--- | :--- |
   | [POST /api/w/markets/quotes](市场表中币种对)|查询市场相关消息|  
   | [POST /api/w/markets/quote](市场表中币种对)|查询市场中某个币种相关消息|  
-  | [POST /api/w/orders/depth/{symbol}](委托记录)|查询市场深度|
+  | [POST /api/w/markets/depth/{symbol}](委托记录)|查询市场深度|
   | [POST /api/01/w/markets/deals/{symbol}](最新成交)|查询市场上最新成交|
   | [POST /api/w/markets/kLine](K线图数据)|查询K线图数据|
   | [POST /api/w/assets/coin](查询币币资产)|查询币币钱包中的所有资产|
